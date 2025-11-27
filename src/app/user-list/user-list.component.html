@@ -1,0 +1,11 @@
+<h3>Registered Users</h3>
+<ul>
+  <li *ngFor="let user of users">
+    <span 
+      (click)="onDelete(user)"
+      [style.color]="user.password.length < 5 ? 'red' : 'black'"
+      style="cursor: pointer; text-decoration: underline;">
+      {{ user.username }}
+    </span>
+  </li>
+</ul>

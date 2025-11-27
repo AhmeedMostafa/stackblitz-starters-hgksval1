@@ -1,0 +1,5 @@
+<h3>Register</h3>
+<input type="text" placeholder="Username" [(ngModel)]="username">
+<input type="password" placeholder="Password" [(ngModel)]="password">
+<button (click)="onSignUp()">Sign Up</button>
+<p *ngIf="errorMessage" style="color: red;">{{ errorMessage }}</p>
